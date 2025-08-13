@@ -1,0 +1,164 @@
+.username_list {
+
+display: flex;
+flex-wrap: wrap;
+list-style: none;
+gap: 25px;
+
+}
+
+
+.username__item {
+
+width: 30.33%;
+text-align: center;
+background-color: rgb(7, 88, 121);
+padding: 0 0 30px 0;
+border-radius: 5%;
+
+
+}
+
+
+.username__btn {
+
+    margin-left: 10px;
+margin-right: 20px;
+   
+margin-bottom: 20px;
+
+
+
+
+}
+
+
+
+
+.main {
+background: linear-gradient(45deg, blue, black)
+
+
+}
+
+.username__title {
+
+
+margin-bottom: 20px ;
+margin-top: 20px ;
+
+
+text-align: center;
+
+color: white;
+
+}
+
+
+
+
+
+
+.username__nameLonersez {
+
+
+padding: 0 5px 0 5px;
+
+
+}
+
+.username__name {
+
+margin-bottom: 20px;
+
+}
+
+
+
+
+
+
+
+.logo {
+
+border-radius: 100%;
+
+
+}
+
+
+.nickname {
+
+gap: 25px;
+
+
+}
+
+
+
+
+
+.header__container {
+
+
+margin-bottom: 0 ;
+padding-bottom: 0 !important;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:768px){
+
+.container {
+
+max-width: 540px;
+
+}
+
+.username__item {
+
+width: 45%;
+
+
+}
+
+}
+
+
+@media (max-width:360px){
+
+.container {
+
+max-width: 300px;
+
+}
+
+
+.username__item {
+
+width: 100%;
+
+
+
+}
+
+.username_list {
+
+    padding: 0px;
+}
+
+}
+
